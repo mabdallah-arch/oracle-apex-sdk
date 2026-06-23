@@ -1,0 +1,35 @@
+<!-- Standard, on-brand summary tiles for a Dynamic Content / PL/SQL region.
+     Light, flat, ocean accent (inherited from the theme). Pairs with sdk-theme.css.
+     This replaces the earlier gradient/dark version, which matched the excluded
+     f111 pages 7-8 and is NOT the house standard. -->
+
+<div class="sdk-metric-grid">
+
+  <div class="sdk-metric">
+    <div class="sdk-metric-label">Open Tickets</div>
+    <div class="sdk-metric-value">&P_OPEN_CNT.</div>
+    <div class="sdk-metric-sub">+&P_OPEN_DELTA. today</div>
+  </div>
+
+  <div class="sdk-metric">
+    <div class="sdk-metric-label">Resolved (SLA)</div>
+    <div class="sdk-metric-value">&P_SLA_PCT.%</div>
+    <div class="sdk-metric-sub">target 95%</div>
+  </div>
+
+  <div class="sdk-metric">
+    <div class="sdk-metric-label">Avg Handle</div>
+    <div class="sdk-metric-value">&P_AHT.</div>
+    <div class="sdk-metric-sub">minutes</div>
+  </div>
+
+  <div class="sdk-metric">
+    <div class="sdk-metric-label">Breached</div>
+    <div class="sdk-metric-value">&P_BREACHED.</div>
+    <div class="sdk-metric-sub"><span class="sdk-pill sdk-pill--er">needs action</span></div>
+  </div>
+
+</div>
+
+<!-- Bind &P_*. to page items populated by your package, e.g.
+     XX<MOD>_DASHBOARD_PKG.GET_KPIS(:Pn_DATE_FROM, :Pn_DATE_TO, :P_OPEN_CNT, ...). -->

@@ -14,12 +14,19 @@ Schema: `APPS` · Environments: `LM_DEV_DBCS` (dev), `LM_PROD_DBCS` (prod) — s
 |-----|---------|--------|
 | `docs/01-naming-conventions.md`     | `XX<MODULE>_*` object & APEX naming standard | ✅ v1.0 |
 | `docs/02-plsql-backend-standards.md`| Backend-first packages, status/txn/error/log patterns | ✅ v1.0 |
+| `docs/05-apex-ux-style-guide.md`    | APEX UX/style standard — the look common to all apps | ✅ v2.0 |
+| `assets/apex/sdk-theme.css`         | On-brand light helpers (UT vars, ocean accent, flat KPI tiles) | ✅ |
+| `assets/apex/kpi-card-snippet.html` | Standard summary-tile markup | ✅ |
+| `assets/apex/sdk-dashboard.css`     | Deprecated (f111 p7–8 dark/gradient one-off — not the standard) | ⛔ |
 | `docs/03-performance-1k-sessions.md`| Concurrency & performance playbook | ⏳ next |
 | `docs/04-methodology-hld-lld.md`    | SDLC method + HLD/LLD fill-in templates | ⏳ next |
-| `docs/05-apex-ux-style-guide.md`    | APEX 26.1 theme, layout, components, UX | ⏳ next |
 | `docs/CONNECTION-RUNBOOK.md`        | DB connection + SQLcl MCP setup (verified) | ✅ |
 | `mcp/`                              | SQLcl MCP server config & helper scripts | ✅ |
 | `samples/`                          | House reference code the standards are derived from | (local only) |
+
+APEX baseline (the look common to every production app): Universal Theme **42**, **Redwood
+Light**, **ocean** pillar, APEX **24.2**; text logo = app name, left nav, IR-driven, Drawer
+dialogs, large buttons. (f111 pages 7–8 dark/gradient dashboard is an excluded exception.)
 
 ## How to use
 
