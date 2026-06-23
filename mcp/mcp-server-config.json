@@ -1,0 +1,9 @@
+{
+  "_comment": "ONE SQLcl MCP server exposes ALL saved SQLcl connections (LM_DEV_DBCS and LM_PROD_DBCS). The agent picks the connection by name; no separate server per DB is needed. Both are saved as THIN connections (jdbc:oracle:thin) so they negotiate Native Network Encryption without OCI native libs. CAUTION: LM_PROD_DBCS is PRODUCTION.",
+  "mcpServers": {
+    "oracle-sqlcl": {
+      "command": "C:\\Org\\sqlcl-latest\\sqlcl\\bin\\sql.exe",
+      "args": ["-mcp"]
+    }
+  }
+}

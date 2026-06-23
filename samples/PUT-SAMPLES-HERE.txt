@@ -1,0 +1,11 @@
+Drop your sample project exports here so I can learn your house style.
+
+Most useful, in priority order:
+  1. Table DDL  (CREATE TABLE ... for a real module, e.g. XXLM_*)
+  2. Package specs + bodies (.pks / .pkb) — your PL/SQL patterns
+  3. APEX app export (f###.sql or the YAML/SQL split export)
+  4. Any naming-convention or coding-standard doc you already use
+  5. Sequences, indexes, views, triggers for one module
+
+Even one complete module end-to-end is enough for me to match your
+conventions (prefixes, error handling, logging, audit columns, etc.).

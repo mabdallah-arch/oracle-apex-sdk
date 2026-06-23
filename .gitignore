@@ -1,0 +1,32 @@
+# Secrets & credentials — NEVER commit
+.env
+*.env
+!*.env.example
+
+# Oracle wallet (mTLS) — keep private
+mcp/wallet/
+**/Wallet_*/
+*.sso
+*.p12
+*.jks
+cwallet.sso
+ewallet.p12
+tnsnames.ora
+sqlnet.ora
+ojdbc.properties
+keystore.jks
+truststore.jks
+
+# SQLcl / runtime
+*.log
+history/
+.sqlcl/
+
+# Oversized sample export (kept local only, not pushed to GitHub)
+samples/f104 Fusion Data Catalog.sql
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
